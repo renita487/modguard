@@ -14,3 +14,6 @@ data/raw/
 # editors / os
 .vscode/
 .DS_Store
+
+# app log
+log.csv

@@ -11,5 +11,5 @@ See [SPEC.md](SPEC.md) for the full spec and [DEBT.md](DEBT.md) for open questio
 ```bash
 pip install -r requirements.txt
 cp .env.example .env   # then add your Gemini key
-streamlit run app/streamlit_app.py
+streamlit run app.py
 ```
